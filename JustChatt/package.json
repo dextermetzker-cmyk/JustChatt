@@ -1,0 +1,9 @@
+{
+  "name": "justchatt-monorepo",
+  "version": "1.0.0",
+  "description": "Secure Chat application hosted as a monorepo on Glitch",
+  "scripts": {
+    "postinstall": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend",
+    "start": "node backend/server.js"
+  }
+}
